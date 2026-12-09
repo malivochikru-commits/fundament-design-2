@@ -1,0 +1,1 @@
+/* Marquee integrated into style.css and main.js */

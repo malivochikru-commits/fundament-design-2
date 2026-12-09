@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050f2e">
+  <title>Библиотека блоков — Фундамент Знаний</title>
+  <meta name="description" content="Готовые секции для сборки страниц.">
+  <link rel="icon" type="image/png" href="img/logo-sm.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-root="">
+  <div class="sky-fallback" aria-hidden="true"></div>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+
+  <div id="preloader" role="progressbar" aria-label="Загрузка"><div class="lpanel t"></div><div class="lpanel b"></div>
+    <div class="pre-card">
+      <div class="pre-logo"><img src="img/logo.png" alt=""></div>
+      <div class="pre-name">Фундамент <span>Знаний</span></div>
+      <div class="pre-bar">
+        <div class="pre-fill" id="pre-fill"></div>
+      </div>
+      <div class="pre-num" id="pre-num">0%</div>
+    </div>
+  </div>
+  <header id="main-nav" aria-label="Основная навигация">
+  <a class="nav-logo" href="index.html" aria-label="Фундамент Знаний — на главную">
+    <img class="nav-logo-img" src="img/logo-sm.png" alt="">
+    <span class="nav-logo-text"><span class="nav-logo-title">ФУНДАМЕНТ</span><span class="nav-logo-sub">ЗНАНИЙ</span></span>
+  </a>
+  <nav class="nav-links" aria-label="Разделы сайта">
+    <span class="nav-pill" aria-hidden="true"></span>
+    <a href="index.html">Главная</a>
+    <a href="breadcrumbs-pages/chapter-predmet.html" class="active"><i class="live-dot" aria-hidden="true"></i>Предметы</a>
+    <a href="index.html#constitution">Конституция</a>
+    <a href="index.html#faq">Вопросы</a>
+  </nav>
+  <span class="nav-sep" aria-hidden="true"></span>
+  <div class="nav-actions">
+    <button class="icon-btn" type="button" data-open-search aria-label="Быстрый поиск (Ctrl+K)" title="Поиск (Ctrl+K)">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="nav-burger" id="nav-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-mobile">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg><span>Меню</span>
+    </button>
+  </div>
+</header>
+
+  <div class="drawer-veil"></div>
+  <aside class="nav-mobile" id="nav-mobile" aria-hidden="true" aria-label="Меню сайта">
+    <div class="drawer-head"><strong>Меню</strong><button class="nav-close" id="nav-close" type="button"
+        aria-label="Закрыть меню"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg></button></div>
+    <a class="nav-link" href="index.html"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+        <path
+          d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+      </svg> Главная</a>
+    <div class="nav-group-title">Главы предмета</div>
+    <a class="nav-link" href="page1.html"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+        <rect width="18" height="11" x="3" y="11" rx="2" />
+        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+      </svg> Личные права</a><a class="nav-link" href="page2.html"><svg class="i " viewBox="0 0 24 24"
+        aria-hidden="true">
+        <path d="m9 12 2 2 4-4" />
+        <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7z" />
+        <path d="M22 19H2" />
+      </svg> Политические права</a><a class="nav-link" href="page3.html"><svg class="i " viewBox="0 0 24 24"
+        aria-hidden="true">
+        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+        <rect width="20" height="14" x="2" y="6" rx="2" />
+      </svg> Экономические права</a><a class="nav-link" href="page4.html"><svg class="i " viewBox="0 0 24 24"
+        aria-hidden="true">
+        <path
+          d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+        <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" />
+      </svg> Социальные права</a><a class="nav-link" href="page5.html"><svg class="i " viewBox="0 0 24 24"
+        aria-hidden="true">
+        <path
+          d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      </svg> Гарантии</a>
+    <div class="nav-group-title">Разделы</div>
+    <div class="acc">
+      <div class="acc-head"><a href="breadcrumbs-pages/chapter-predmet.html">ОГП</a><button class="acc-toggle"
+          type="button" aria-expanded="false" aria-label="Развернуть"><svg class="i " viewBox="0 0 24 24"
+            aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg></button></div>
+      <div class="acc-body">
+        <div>
+          <div class="acc">
+            <div class="acc-head"><a href="breadcrumbs-pages/chapter-glava.html">Личные права</a><button
+                class="acc-toggle" type="button" aria-expanded="false" aria-label="Развернуть"><svg class="i "
+                  viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg></button></div>
+            <div class="acc-body">
+              <div><a class="sub" href="breadcrumbs-pages/chapter-razdel.html">Семь ключевых прав</a><a class="sub"
+                  href="page1.html">Вся глава целиком</a></div>
+            </div>
+          </div><a class="sub" href="page2.html">Политические права</a><a class="sub" href="page3.html">Экономические
+            права</a><a class="sub" href="page4.html">Социальные права</a><a class="sub" href="page5.html">Гарантии</a>
+        </div>
+      </div>
+    </div>
+    <div class="acc">
+      <div class="acc-head"><span>Статьи Конституции</span><button class="acc-toggle" type="button"
+          aria-expanded="false" aria-label="Развернуть"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg></button></div>
+      <div class="acc-body">
+        <div>
+          <div class="search" data-search="art-list"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg><input type="search" placeholder="Поиск по статьям…" autocomplete="off" spellcheck="false"><button
+              type="button" aria-label="Очистить поиск"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg></button></div>
+          <div id="art-list"><a class="sub" data-article
+              href="https://fundament-znaniy.uz/statyi/konstitutsiya-uzbekistana-glava-1" target="_blank"
+              rel="noopener">Глава I. Государственный суверенитет</a><a class="sub" data-article
+              href="https://fundament-znaniy.uz/statyi/konstitutsiya-uzbekistana-glava-2" target="_blank"
+              rel="noopener">Глава II. Народовластие</a><a class="sub" data-article
+              href="https://fundament-znaniy.uz/statyi/konstitutsiya-uzbekistana-glava-3" target="_blank"
+              rel="noopener">Глава III. Верховенство Конституции и закона</a><a class="sub" data-article
+              href="https://fundament-znaniy.uz/statyi/konstitutsiya-uzbekistana-glava-4" target="_blank"
+              rel="noopener">Глава IV. Внешняя политика</a><a class="sub" data-article
+              href="https://fundament-znaniy.uz/statyi/konstitutsiia-respubliki-uzbekistan-osnovnye-prava-svobody-i-obiazannosti-cheloveka-i-grazhdanina-glava-v-obshchie-polozheniia"
+              target="_blank" rel="noopener">Глава V. Общие положения</a>
+            <div class="search-empty" hidden>Ничего не найдено. Попробуйте изменить запрос.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <main>
+
+
+    <!-- Новая page-hero -->
+    <header class="hero hero--center">
+  <canvas class="hero-particles" aria-hidden="true"></canvas><div class="ring-glow" aria-hidden="true"><i></i><b></b></div><div class="hero-lines" aria-hidden="true"><span>ФУНДАМЕНТ ЗНАНИЙ · 2026</span><span>УЗБЕКИСТАН · 2026</span></div>
+
+      <div class="bg-img" style="background-image:url(img/hero-library.jpg)"></div>
+
+      <div class="wrap">
+
+        <div>
+          <div class="rise"><span class="badge">Узбекистан · 2026</span></div>
+          <h1 class="hero-title rise" style="--d:.08s" data-typewriter>
+            <span class="line"><span class="tw1">Фундамент</span><span class="caret c1"
+                aria-hidden="true"></span></span>
+            <span class="line hl"><span class="tw2">Знаний</span><span class="caret c2"
+                aria-hidden="true"></span></span>
+          </h1>
+          <p class="hero-desc rise" style="--d:.16s"><strong>Фундамент Знаний</strong> — здесь вы сможете найти полезную
+            информацию о статьях, знания из книг и многое другое.</p>
+          <div class="hero-btns rise" style="--d:.24s">
+            <a href="#topics" class="btn btn-primary">Начать изучение <svg class="i " viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg></a>
+            <a href="#intro" class="btn btn-ghost">О проекте</a>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- новая - MARQUE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-item">Личные права</div>
+        <div class="marquee-item">Политические права</div>
+        <div class="marquee-item">Экономические права</div>
+        <div class="marquee-item">Социальные права</div>
+        <div class="marquee-item">Гарантии прав</div>
+        <div class="marquee-item">Конституция РУз</div>
+        <div class="marquee-item">Личные права</div>
+        <div class="marquee-item">Политические права</div>
+        <div class="marquee-item">Экономические права</div>
+        <div class="marquee-item">Социальные права</div>
+        <div class="marquee-item">Гарантии прав</div>
+        <div class="marquee-item">Конституция РУз</div>
+      </div>
+    </div>
+
+    <section class="sec sec--white ">
+
+      <div class="wrap">
+        <div class="split">
+          <div>
+
+            <div class="sec-head reveal">
+              <div class="label">Основа основ</div>
+              <h2 class="sec-title" data-split>Что такое<br><em>личные права?</em></h2>
+
+            </div>
+            <div class="body-text reveal">
+              <p>Личные права — это <strong>фундаментальные права человека</strong>, обеспечивающие свободу и автономию
+                личности.</p>
+            </div>
+            <ul class="checks">
+              <li class="reveal"><span class="tick"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg></span><span>Познавательные статьи и материалы.</span></li>
+              <li class="reveal"><span class="tick"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg></span><span>Ключевые мысли и знания из лучших книг.</span></li>
+              <li class="reveal"><span class="tick"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg></span><span>Практические советы и лайфхаки на каждый день.</span></li>
+            </ul>
+            <button class="media-thumb reveal" type="button" data-media-open data-media-type="youtube"
+              data-media-src="https://www.youtube.com/watch?v=yRJ64iSBH3I" aria-label="Смотреть видео">
+              <img src="https://img.youtube.com/vi/yRJ64iSBH3I/hqdefault.jpg" alt="" loading="lazy"><span
+                class="play"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+                </svg></span>
+            </button>
+          </div>
+          <div class="stack">
+            <figure class="photo-frame wide reveal" style="margin:0">
+              <img src="img/study.jpg" alt="" loading="lazy">
+              <figcaption class="stamp glass"><span class="logo-tile"><img src="img/logo-sm.png" alt=""></span>
+                <div><b>Фундамент Знаний</b><span>Фото с подписью</span></div>
+              </figcaption>
+            </figure>
+            <div class="note reveal">
+              <p><strong>Ключевой принцип:</strong> Личные права носят абсолютный характер.</p><svg class="i "
+                viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="sec sec--light ">
+
+      <div class="wrap">
+
+        <div class="sec-head reveal">
+          <div class="label">Ваши права</div>
+          <h2 class="sec-title" data-split>Три<br><em>карточки</em></h2>
+
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              </svg></div>
+            <span class="tag">Ст. 25</span>
+            <h3>Право на жизнь</h3>
+            <p>Каждый человек имеет неотъемлемое право на жизнь и защиту государства от посягательств на неё. Никто не
+              может быть произвольно лишён жизни. В Узбекистане действует мораторий на смертную казнь, закреплённый
+              законодательно.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+              </svg></div>
+            <span class="tag">Ст. 28</span>
+            <h3>Достоинство личности</h3>
+            <p>Достоинство человека неприкосновенно и охраняется государством. Никто не должен подвергаться пыткам,
+              насилию или унизительному обращению. Без добровольного согласия никого нельзя подвергать медицинским или
+              иным опытам.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="18" height="11" x="3" y="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0 1 9.9-1" />
+              </svg></div>
+            <span class="tag">Ст. 27</span>
+            <h3>Личная неприкосновенность</h3>
+            <p>Никто не может быть подвергнут аресту или задержанию иначе как на законных основаниях. До судебного
+              приговора лицо не может считаться виновным в совершении преступления. Задержание без санкции прокурора —
+              не более 48 часов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="sec sec--dark glow ">
+      <div class="sec__bg" style="background-image:url(img/courthouse.jpg)"></div>
+      <div class="wrap">
+
+        <div class="sec-head reveal">
+          <div class="label">Ваши права</div>
+          <h2 class="sec-title" data-split>Три<br><em>карточки</em></h2>
+
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                <path
+                  d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg></div>
+            <span class="tag">Ст. 32</span>
+            <h3>Неприкосновенность жилища</h3>
+            <p>Жилище неприкосновенно. Никто не вправе без законного основания войти в жилище против воли проживающих в
+              нём лиц. Обыск и иные следственные действия в жилище производятся только на основании решения суда.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="18" height="11" x="3" y="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg></div>
+            <span class="tag">Ст. 30</span>
+            <h3>Частная жизнь</h3>
+            <p>Каждый имеет право на неприкосновенность частной жизни, личную и семейную тайну, защиту чести и
+              репутации. Сбор, хранение, использование и распространение информации о частной жизни — только с согласия
+              человека или по решению суда.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg></div>
+            <span class="tag">Ст. 31</span>
+            <h3>Тайна переписки</h3>
+            <p>Гарантируется тайна переписки, телефонных переговоров, почтовых, телеграфных и иных сообщений.
+              Ограничение этого права допускается лишь в случаях и порядке, прямо предусмотренных законом, — только по
+              решению суда.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="sec sec--dark quote-sec" style="padding:clamp(72px,9vw,120px) 0">
+      <div class="sec__bg" style="background-image:url(img/registan.jpg)"></div>
+      <div class="wrap">
+        <div class="quotes single">
+          <div class="quote glass reveal">
+            <div class="qi"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" />
+                <path
+                  d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" />
+              </svg></div>
+            <blockquote>«Никто не может быть подвергнут пыткам, насилию, другому жестокому, бесчеловечному или
+              унижающему достоинство обращению»</blockquote><cite>— Конституция РУз, статья 28</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--light ">
+
+      <div class="wrap">
+
+        <div class="sec-head reveal center">
+          <div class="label">На практике</div>
+          <h2 class="sec-title" data-split>Как это<br><em>работает</em></h2>
+
+        </div>
+        <div class="timeline">
+          <article class="tl-item reveal">
+            <span class="tl-label">Обыск</span>
+            <h3>Неприкосновенность вашего дома</h3>
+            <div class="tl-sub">Статья 32 Конституции РУз</div>
+            <p>Обыск в жилище проводится только на основании решения суда. Сотрудники обязаны предъявить судебное
+              решение.</p>
+          </article>
+          <article class="tl-item reveal">
+            <span class="tl-label">Свобода совести</span>
+            <h3>Религиозные убеждения</h3>
+            <div class="tl-sub">Статья 35 Конституции РУз</div>
+            <p>Каждый сам решает, во что верить — государство не вправе принуждать.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="sec sec--dark ">
+      <div class="sec__bg" style="background-image:url(img/study.jpg)"></div>
+      <div class="wrap">
+
+        <div class="sec-head reveal">
+          <div class="label">В деталях</div>
+          <h2 class="sec-title" data-split>Трудовые права:<br><em>ваши гарантии</em></h2>
+
+        </div>
+        <div class="grid grid-2">
+          <div class="col-panel reveal">
+            <h3>Права работника</h3>
+            <ul class="checks">
+              <li class="reveal"><span class="tick"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg></span><span>Право на объединение в профсоюзы</span></li>
+              <li class="reveal"><span class="tick"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg></span><span>Запрет дискриминации при приёме на работу</span></li>
+            </ul>
+          </div>
+          <div class="col-panel reveal">
+            <h3>Права предпринимателя</h3>
+            <ul class="checks">
+              <li class="reveal"><span class="tick"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg></span><span>Свободный выбор вида и формы предпринимательства</span></li>
+              <li class="reveal"><span class="tick"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg></span><span>Оспаривание штрафов и решений госорганов в суде</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--dark " id="algorithm">
+      <div class="sec__bg" style="background-image:url(img/courthouse.jpg)"></div>
+      <div class="wrap">
+
+        <div class="sec-head reveal center">
+          <div class="label">Алгоритм действий</div>
+          <h2 class="sec-title" data-split>Что делать если<br><em>нарушили права?</em></h2>
+          <p class="sec-sub">Порядок действий при нарушении прав государственными органами в Узбекистане:</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+                <circle cx="12" cy="13" r="3" />
+              </svg></div>
+            <h3>Зафиксируй</h3>
+            <p>Сфотографируй нарушение, запиши данные должностных лиц. Сохрани все документы и квитанции.</p>
+          </div>
+          <div class="step reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg></div>
+            <h3>Вызови адвоката</h3>
+            <p>При задержании — немедленно требуй адвоката. Не давай показания без него. Молчание — ваше право.</p>
+          </div>
+          <div class="step reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                <path d="M10 9H8" />
+                <path d="M16 13H8" />
+                <path d="M16 17H8" />
+              </svg></div>
+            <h3>Подай жалобу</h3>
+            <p>Жалоба в вышестоящий орган, прокуратуру или омбудсмену через my.gov.uz — онлайн и бесплатно.</p>
+          </div>
+          <div class="step reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                <path d="M7 21h10" />
+                <path d="M12 3v18" />
+                <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" />
+              </svg></div>
+            <h3>Иди в суд</h3>
+            <p>Обжалуй незаконные действия в административном суде. Подай иск о возмещении ущерба в гражданский суд.</p>
+          </div>
+          <div class="step reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                <path d="M2 12h20" />
+              </svg></div>
+            <h3>Уровень ООН</h3>
+            <p>Если все суды отказали — обратись в Комитет ООН по правам человека через официальную процедуру.</p>
+          </div>
+          <div class="step reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                <path d="M2 12h20" />
+              </svg></div>
+            <h3>Уровень ООН</h3>
+            <p>Если все суды отказали — обратись в Комитет ООН по правам человека через официальную процедуру.</p>
+          </div>
+          <div class="step reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                <path d="M2 12h20" />
+              </svg></div>
+            <h3>Уровень ООН</h3>
+            <p>Если все суды отказали — обратись в Комитет ООН по правам человека через официальную процедуру.</p>
+          </div>
+          <div class="step reveal">
+            <div class="ico"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                <path d="M2 12h20" />
+              </svg></div>
+            <h3>Уровень ООН</h3>
+            <p>Если все суды отказали — обратись в Комитет ООН по правам человека через официальную процедуру.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="sec sec--white ">
+
+      <div class="wrap">
+
+        <div class="sec-head reveal center">
+          <div class="label">FAQ</div>
+          <h2 class="sec-title" data-split>Ответы на вопросы</h2>
+
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal"><button class="faq-trigger" type="button" aria-expanded="false">
+              <h3>Для чего предназначен этот сайт?</h3><span class="faq-ico"><svg class="i " viewBox="0 0 24 24"
+                  aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="M12 5v14" />
+                </svg></span>
+            </button>
+            <div class="faq-content">
+              <div>
+                <p>Наш сайт является официальной образовательной платформой учебного центра «Fundament Znaniy». Здесь вы
+                  можете ознакомиться с учебными предметами, прочитать статьи, изучить Конституцию Республики Узбекистан
+                  и получить доступ к учебным материалам.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal"><button class="faq-trigger" type="button" aria-expanded="false">
+              <h3>Как найти нужные учебные материалы на сайте?</h3><span class="faq-ico"><svg class="i "
+                  viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="M12 5v14" />
+                </svg></span>
+            </button>
+            <div class="faq-content">
+              <div>
+                <p>Все материалы структурированы по иерархии: «Предметы» → «Классы» → «Главы» → «Разделы». Вы можете
+                  выбрать интересующий вас предмет на главной странице и по шагам перейти к конкретному уроку или
+                  лекции.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="page-nav">
+      <div class="wrap">
+        <a href="index.html" class="btn btn-ghost"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m12 19-7-7 7-7" />
+            <path d="M19 12H5" />
+          </svg> Главная</a>
+        <div class="center"><small>Следующий раздел</small><b>Политические права</b></div>
+        <a href="page2.html" class="btn btn-primary">Далее <svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><img src="img/logo-sm.png" alt=""><b>FUNDAMENT <span>ZNANIY</span></b></div>
+          <p>Образовательный сайт.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="https://fundament-znaniy.uz/user-agreement" target="_blank" rel="noopener">Пользовательское
+                соглашение</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Обучение</h4>
+          <ul>
+            <li><a href="breadcrumbs-pages/chapter-predmet.html">ОГП</a></li>
+            <li><a href="index.html#constitution">Конституция РУз</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul>
+            <li class="contact"><svg class="i " viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg><a href="mailto:u.dilshodd@gmail.com">u.dilshodd@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Fundament Znaniy. Все права защищены.</p>
+        <p>Куратор: <strong>Алмаз Зафарович</strong> · Разработчик: <strong>Убайдуллаев Дильшод</strong></p>
+      </div>
+    </div>
+  </footer>
+  <div class="float-widget">
+    <button class="float-btn" id="float-btn" type="button" aria-label="Поддержка" aria-expanded="false"><svg class="i "
+        viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+      </svg></button>
+    <div class="float-popup" id="float-popup" hidden>
+      <div class="float-head"><b>Техподдержка</b><button id="float-close" type="button" aria-label="Закрыть"><svg
+            class="i " viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg></button></div>
+      <p>Нашли ошибку или недочет в работе сайта? Пожалуйста, напишите нам</p>
+      <a class="btn btn-primary" href="mailto:u.dilshodd@gmail.com">Написать в поддержку</a>
+    </div>
+  </div>
+  <div class="media-modal" id="media-modal" hidden>
+    <div class="media-backdrop" data-media-close></div>
+    <div class="media-dialog" role="dialog" aria-modal="true" aria-label="Видео">
+      <button class="media-close" type="button" data-media-close aria-label="Закрыть"><svg class="i "
+          viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg></button>
+      <div class="media-content" id="media-content"></div>
+    </div>
+  </div>
+  <script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/world3d.js"></script>
+<script src="js/main.js"></script>
+</body>
+
+</html>

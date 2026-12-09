@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050f2e">
+  <title>Страница не найдена — Фундамент Знаний</title>
+  <meta name="description" content="Страница ошибки">
+  <link rel="icon" type="image/png" href="img/logo-sm.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-root="" data-world="dots">
+  <div class="sky-fallback" aria-hidden="true"></div>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+
+<div id="preloader" role="progressbar" aria-label="Загрузка"><div class="lpanel t"></div><div class="lpanel b"></div>
+  <div class="pre-card">
+    <div class="pre-logo"><img src="img/logo.png" alt=""></div>
+    <div class="pre-name">Фундамент <span>Знаний</span></div>
+    <div class="pre-bar"><div class="pre-fill" id="pre-fill"></div></div>
+    <div class="pre-num" id="pre-num">0%</div>
+  </div>
+</div>
+<header id="main-nav" aria-label="Основная навигация">
+  <a class="nav-logo" href="index.html" aria-label="Фундамент Знаний — на главную">
+    <img class="nav-logo-img" src="img/logo-sm.png" alt="">
+    <span class="nav-logo-text"><span class="nav-logo-title">ФУНДАМЕНТ</span><span class="nav-logo-sub">ЗНАНИЙ</span></span>
+  </a>
+  <nav class="nav-links" aria-label="Разделы сайта">
+    <span class="nav-pill" aria-hidden="true"></span>
+    <a href="index.html">Главная</a>
+    <a href="breadcrumbs-pages/chapter-predmet.html" class="active"><i class="live-dot" aria-hidden="true"></i>Предметы</a>
+    <a href="index.html#constitution">Конституция</a>
+    <a href="index.html#faq">Вопросы</a>
+  </nav>
+  <span class="nav-sep" aria-hidden="true"></span>
+  <div class="nav-actions">
+    <button class="icon-btn" type="button" data-open-search aria-label="Быстрый поиск (Ctrl+K)" title="Поиск (Ctrl+K)">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="nav-burger" id="nav-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-mobile">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg><span>Меню</span>
+    </button>
+  </div>
+</header>
+
+<div class="drawer-veil"></div>
+<aside class="nav-mobile" id="nav-mobile" aria-hidden="true" aria-label="Меню сайта">
+  <div class="drawer-head"><strong>Меню</strong><button class="nav-close" id="nav-close" type="button" aria-label="Закрыть меню"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+  <a class="nav-link" href="index.html"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg> Главная</a>
+  <div class="nav-group-title">Главы предмета</div>
+  <a class="nav-link" href="page1.html"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Личные права</a><a class="nav-link" href="page2.html"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m9 12 2 2 4-4"/><path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7z"/><path d="M22 19H2"/></svg> Политические права</a><a class="nav-link" href="page3.html"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg> Экономические права</a><a class="nav-link" href="page4.html"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg> Социальные права</a><a class="nav-link" href="page5.html"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg> Гарантии</a>
+  <div class="nav-group-title">Разделы</div>
+  <div class="acc"><div class="acc-head"><a href="breadcrumbs-pages/chapter-predmet.html">ОГП</a><button class="acc-toggle" type="button" aria-expanded="false" aria-label="Развернуть"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    <div class="acc-body"><div><div class="acc"><div class="acc-head"><a href="breadcrumbs-pages/chapter-glava.html">Личные права</a><button class="acc-toggle" type="button" aria-expanded="false" aria-label="Развернуть"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+        <div class="acc-body"><div><a class="sub" href="breadcrumbs-pages/chapter-razdel.html">Семь ключевых прав</a><a class="sub" href="page1.html">Вся глава целиком</a></div></div></div><a class="sub" href="page2.html">Политические права</a><a class="sub" href="page3.html">Экономические права</a><a class="sub" href="page4.html">Социальные права</a><a class="sub" href="page5.html">Гарантии</a></div></div></div>
+  <div class="acc"><div class="acc-head"><span>Статьи Конституции</span><button class="acc-toggle" type="button" aria-expanded="false" aria-label="Развернуть"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    <div class="acc-body"><div>
+      <div class="search" data-search="art-list"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" placeholder="Поиск по статьям…" autocomplete="off" spellcheck="false"><button type="button" aria-label="Очистить поиск"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+      <div id="art-list"><a class="sub" data-article href="https://fundament-znaniy.uz/statyi/konstitutsiya-uzbekistana-glava-1" target="_blank" rel="noopener">Глава I. Государственный суверенитет</a><a class="sub" data-article href="https://fundament-znaniy.uz/statyi/konstitutsiya-uzbekistana-glava-2" target="_blank" rel="noopener">Глава II. Народовластие</a><a class="sub" data-article href="https://fundament-znaniy.uz/statyi/konstitutsiya-uzbekistana-glava-3" target="_blank" rel="noopener">Глава III. Верховенство Конституции и закона</a><a class="sub" data-article href="https://fundament-znaniy.uz/statyi/konstitutsiya-uzbekistana-glava-4" target="_blank" rel="noopener">Глава IV. Внешняя политика</a><a class="sub" data-article href="https://fundament-znaniy.uz/statyi/konstitutsiia-respubliki-uzbekistan-osnovnye-prava-svobody-i-obiazannosti-cheloveka-i-grazhdanina-glava-v-obshchie-polozheniia" target="_blank" rel="noopener">Глава V. Общие положения</a>
+        <div class="search-empty" hidden>Ничего не найдено. Попробуйте изменить запрос.</div></div>
+    </div></div></div>
+</aside>
+<main>
+
+<header class="hero hero--center">
+  <canvas class="hero-particles" aria-hidden="true"></canvas><div class="ring-glow" aria-hidden="true"><i></i><b></b></div><div class="hero-lines" aria-hidden="true"><span>ФУНДАМЕНТ ЗНАНИЙ · 2026</span><span>СИСТЕМА · 404</span></div>
+  <div class="bg-img" style="background-image:url(img/courthouse.jpg)"></div>
+  <div class="wrap" style="display:grid;justify-items:center">
+    <div class="err-code rise" id="err-code">404</div>
+    <div class="rise" style="--d:.05s"><span class="badge" id="err-badge">Ошибка · 404</span></div>
+    <h1 class="hero-title rise" id="err-title" style="--d:.1s"><span class="line">Страница</span><span class="line hl">не найдена</span></h1>
+    <p class="hero-desc rise" id="err-message" style="--d:.18s">Возможно, ссылка устарела или страница была перенесена. Проверь адрес или вернись на главную.</p>
+    <div class="hero-btns rise" style="--d:.26s">
+      <button class="btn btn-ghost" id="err-back" type="button"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> Назад</button>
+      <a href="index.html" class="btn btn-primary">На главную <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</header>
+<script>
+  (function () {
+    var back = document.getElementById('err-back');
+    if (back) back.addEventListener('click', function () { history.back(); });
+    var p = new URLSearchParams(location.search);
+    var code = (p.get('code') || '404').trim();
+    var title = (p.get('title') || '').trim();
+    var message = (p.get('message') || '').trim();
+    document.getElementById('err-code').textContent = code;
+    document.getElementById('err-badge').textContent = 'Ошибка · ' + code;
+    if (title) {
+      var h = document.getElementById('err-title');
+      h.textContent = '';
+      var a = document.createElement('span'); a.className = 'line'; a.textContent = 'Ошибка';
+      var b = document.createElement('span'); b.className = 'line hl'; b.textContent = title;
+      h.appendChild(a); h.appendChild(b);
+    }
+    if (message) document.getElementById('err-message').textContent = message;
+  })();
+</script>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand"><img src="img/logo-sm.png" alt=""><b>FUNDAMENT <span>ZNANIY</span></b></div>
+        <p>Образовательный сайт.</p>
+      </div>
+      <div class="footer-col"><h4>Страницы</h4><ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="https://fundament-znaniy.uz/user-agreement" target="_blank" rel="noopener">Пользовательское соглашение</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Обучение</h4><ul>
+        <li><a href="breadcrumbs-pages/chapter-predmet.html">ОГП</a></li>
+        <li><a href="index.html#constitution">Конституция РУз</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Контакты</h4><ul>
+        <li class="contact"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:u.dilshodd@gmail.com">u.dilshodd@gmail.com</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Fundament Znaniy. Все права защищены.</p>
+      <p>Куратор: <strong>Алмаз Зафарович</strong> · Разработчик: <strong>Убайдуллаев Дильшод</strong></p>
+    </div>
+  </div>
+</footer>
+<div class="float-widget">
+  <button class="float-btn" id="float-btn" type="button" aria-label="Поддержка" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></button>
+  <div class="float-popup" id="float-popup" hidden>
+    <div class="float-head"><b>Техподдержка</b><button id="float-close" type="button" aria-label="Закрыть"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+    <p>Нашли ошибку или недочет в работе сайта? Пожалуйста, напишите нам</p>
+    <a class="btn btn-primary" href="mailto:u.dilshodd@gmail.com">Написать в поддержку</a>
+  </div>
+</div>
+<div class="media-modal" id="media-modal" hidden>
+  <div class="media-backdrop" data-media-close></div>
+  <div class="media-dialog" role="dialog" aria-modal="true" aria-label="Видео">
+    <button class="media-close" type="button" data-media-close aria-label="Закрыть"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    <div class="media-content" id="media-content"></div>
+  </div>
+</div>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/world3d.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
